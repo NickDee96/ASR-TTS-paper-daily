@@ -1415,7 +1415,13 @@
     "2611.39339": "|**2026-11-29**|**Typhoon ASR Edge: A 33M-Parameter Thai Speech Recognition Model with Decode-Time Keyword Boosting**|Warit Sirichotedumrong et.al.|[2611.39339](http://arxiv.org/abs/2611.39339)|null|\n",
     "2611.39333": "|**2026-11-29**|**MergeASR: Efficient Automatic Speech Recognition with Lightweight Cache-Based Token Merging**|Wenhui Ou et.al.|[2611.39333](http://arxiv.org/abs/2611.39333)|null|\n",
     "2611.38714": "|**2026-11-28**|**Towards High-performance and Fine-grained SSL Speech Foundation Models Pruning Using Sparsity-Aware Self-Pinching Gates**|Haoning Xu et.al.|[2611.38714](http://arxiv.org/abs/2611.38714)|null|\n",
-    "2612.00019": "|**2026-10-31**|**JML: A Large-Scale Fongbe Speech Corpus for ASR and Tonal Modeling**|Fréjus A. A. Laleye et.al.|[2612.00019](http://arxiv.org/abs/2612.00019)|null|\n"
+    "2612.00019": "|**2026-10-31**|**JML: A Large-Scale Fongbe Speech Corpus for ASR and Tonal Modeling**|Fréjus A. A. Laleye et.al.|[2612.00019](http://arxiv.org/abs/2612.00019)|null|\n",
+    "2612.05562": "|**2026-12-03**|**REMAIN: Remembering Past the Context in Streaming Egocentric Video**|An-Kai Chen et.al.|[2612.05562](http://arxiv.org/abs/2612.05562)|null|\n",
+    "2612.05554": "|**2026-12-03**|**TurnMaster: A Synthetic Spoken Dialogue Benchmark for Voicebot End-Of-Turn detection**|Camille Lavigne et.al.|[2612.05554](http://arxiv.org/abs/2612.05554)|null|\n",
+    "2612.05293": "|**2026-12-03**|**Listen, Then Resynthesize: Streaming Target Speaker Extraction with Target-Aware Semantic Conditioning**|Xu Li et.al.|[2612.05293](http://arxiv.org/abs/2612.05293)|null|\n",
+    "2612.05245": "|**2026-12-03**|**Adaptive Synchronous Text Stream Refinement via Monotonic Latency-Aware Training**|Khanh Le et.al.|[2612.05245](http://arxiv.org/abs/2612.05245)|null|\n",
+    "2612.05198": "|**2026-12-03**|**Paxa PoopeyASR: A Syllable-Rate Speech Recognizer for Thai and English**|Pakorn Nathong et.al.|[2612.05198](http://arxiv.org/abs/2612.05198)|null|\n",
+    "2612.04743": "|**2026-12-02**|**FonBench: A Tone-Aware Benchmark for Fongbe Speech Recognition**|Fréjus A. A. Laleye et.al.|[2612.04743](http://arxiv.org/abs/2612.04743)|null|\n"
   },
   "TTS": {
     "2509.06074": "|**2025-09-07**|**Multimodal Fine-grained Context Interaction Graph Modeling for Conversational Speech Synthesis**|Zhenqi Jia et.al.|[2509.06074](http://arxiv.org/abs/2509.06074)|null|\n",
@@ -2405,7 +2411,11 @@
     "2611.40840": "|**2026-11-30**|**Listenability of Synthetic Speech: On the Effect of Linguistic Registers in Text-to-Speech Input**|Maja Jønck Hjuler et.al.|[2611.40840](http://arxiv.org/abs/2611.40840)|null|\n",
     "2611.39124": "|**2026-11-28**|**A Test-Time Solver for Uncertainty-Aware 4D Novel View Synthesis**|Miaowei Wang et.al.|[2611.39124](http://arxiv.org/abs/2611.39124)|null|\n",
     "2611.38447": "|**2026-11-28**|**CaDiS: Causal Diffusion Transformer for Streaming Speech Generation**|Baotong Tian et.al.|[2611.38447](http://arxiv.org/abs/2611.38447)|null|\n",
-    "2612.02468": "|**2026-11-04**|**Swarlekha: Resource-Constrained Adaptation of Chatterbox for Nepali Text-to-Speech and Zero-Shot Voice Cloning**|Indra Prasad Sapkota et.al.|[2612.02468](http://arxiv.org/abs/2612.02468)|null|\n"
+    "2612.02468": "|**2026-11-04**|**Swarlekha: Resource-Constrained Adaptation of Chatterbox for Nepali Text-to-Speech and Zero-Shot Voice Cloning**|Indra Prasad Sapkota et.al.|[2612.02468](http://arxiv.org/abs/2612.02468)|null|\n",
+    "2612.06192": "|**2026-12-03**|**Fast Training, Faster Inference: Mask-Driven Multi-Token Prediction for Speech LLMs**|Haoning Xu et.al.|[2612.06192](http://arxiv.org/abs/2612.06192)|null|\n",
+    "2612.05671": "|**2026-12-03**|**EmoPilot: Label-Free Emotion Cue Prediction for Zero-Shot Text-to-Speech**|Yiyang Chen et.al.|[2612.05671](http://arxiv.org/abs/2612.05671)|null|\n",
+    "2612.05410": "|**2026-12-03**|**Learning to Speak Before Learning to Read: Conversational Speech Pretraining for Text-to-Speech**|Bagzhan Karl et.al.|[2612.05410](http://arxiv.org/abs/2612.05410)|null|\n",
+    "2612.05282": "|**2026-12-03**|**Reveal Time Distribution Distillation: Accelerating Masked Diffusion Text to Speech**|Akash Paswan et.al.|[2612.05282](http://arxiv.org/abs/2612.05282)|null|\n"
   },
   "Machine Translation": {
     "2509.05209": "|**2025-09-09**|**Hunyuan-MT Technical Report**|Mao Zheng et.al.|[2509.05209](http://arxiv.org/abs/2509.05209)|null|\n",
