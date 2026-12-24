@@ -1439,7 +1439,7 @@
     "2612.17287": "|**2026-12-10**|**ATLAS: Agentic ASR Tuning for Research Labor Scaling**|Masao Someki et.al.|[2612.17287](http://arxiv.org/abs/2612.17287)|null|\n",
     "2612.17066": "|**2026-12-10**|**Adapting Speech Foundation Models for Target-Speaker ASR via Prefix-Based Enrollment-Mixture Attention**|Yushi Wang et.al.|[2612.17066](http://arxiv.org/abs/2612.17066)|null|\n",
     "2612.16217": "|**2026-12-10**|**Uncertainty as an Underconstrained Axis in Lossy Compression**|Enzo Tartaglione et.al.|[2612.16217](http://arxiv.org/abs/2612.16217)|null|\n",
-    "2612.15931": "|**2026-12-10**|**How to Train a Frontier LLM-based ASR Model**|Shiladitya Dutta et.al.|[2612.15931](http://arxiv.org/abs/2612.15931)|null|\n",
+    "2612.15931": "|**2026-12-23**|**A Bag of Tricks for Training a Frontier LLM-Based 1B ASR Model**|Shiladitya Dutta et.al.|[2612.15931](http://arxiv.org/abs/2612.15931)|null|\n",
     "2612.14803": "|**2026-12-16**|**VoxNexus-ASR-v1: Compact On-Device Streaming Speech Recognition**|Mingjie Chen et.al.|[2612.14803](http://arxiv.org/abs/2612.14803)|null|\n",
     "2612.14539": "|**2026-12-16**|**HelpMum AfricanHealth Lingual: A 546-Hour Parallel Scripted Maternal and Child Health Speech Corpus for Four Nigerian Languages**|Thanni Adewuyi et.al.|[2612.14539](http://arxiv.org/abs/2612.14539)|null|\n",
     "2612.14327": "|**2026-12-09**|**A Transfer Learning Framework for Cross-Lingual Visual Speech Recognition with Script-Aware Transliteration**|Chowdhury Isfatul Karim et.al.|[2612.14327](http://arxiv.org/abs/2612.14327)|null|\n",
@@ -1482,8 +1482,15 @@
     "2612.37259": "|**2026-12-22**|**An end-to-end speech accent recognition method based on hybrid CTC/attention transformer ASR**|Qiang Gao et.al.|[2612.37259](http://arxiv.org/abs/2612.37259)|null|\n",
     "2612.37240": "|**2026-12-22**|**dots.scribe Technical Report**|Yufeng Ma et.al.|[2612.37240](http://arxiv.org/abs/2612.37240)|null|\n",
     "2612.36607": "|**2026-12-22**|**Skydive-Neo: An Open-Source Native Full-Duplex Voice Computer-Use Agent**|Qize Yu et.al.|[2612.36607](http://arxiv.org/abs/2612.36607)|null|\n",
-    "2612.36347": "|**2026-12-22**|**ThinkVoice-Santral: A Turkish Call Center ASR Evaluation Set**|Bilal Emir Uçar et.al.|[2612.36347](http://arxiv.org/abs/2612.36347)|**[link](https://github.com/ThinkVoiceAI/ThinkVoice-Santral)**|\n",
-    "2612.36307": "|**2026-12-22**|**CROWS: A Multilingual Speech Corpus and a Curation Framework for Adversarially Incentivized Crowdsourcing**|Yash Vyas et.al.|[2612.36307](http://arxiv.org/abs/2612.36307)|null|\n"
+    "2612.36347": "|**2026-12-22**|**ThinkVoice-Santral: A Turkish Call Center ASR Evaluation Set**|Bilal Emir Uçar et.al.|[2612.36347](http://arxiv.org/abs/2612.36347)|null|\n",
+    "2612.36307": "|**2026-12-22**|**CROWS: A Multilingual Speech Corpus and a Curation Framework for Adversarially Incentivized Crowdsourcing**|Yash Vyas et.al.|[2612.36307](http://arxiv.org/abs/2612.36307)|null|\n",
+    "2612.39586": "|**2026-12-23**|**Improving Speech Recognition with Deep Cross-Layer Attention and Encoder Looping**|Amit Kumar Singh Yadav et.al.|[2612.39586](http://arxiv.org/abs/2612.39586)|null|\n",
+    "2612.39541": "|**2026-12-23**|**NextDuplex: A Three-Tier Benchmark for Real-World Chinese Contact-Center Voice Agents**| NextDuplex Team et.al.|[2612.39541](http://arxiv.org/abs/2612.39541)|null|\n",
+    "2612.39523": "|**2026-12-23**|**Assessing the capabilities of modern LLMs for Guarani: From tokenization to language understanding, reasoning, and speech recognition**|Jorge Saldivar et.al.|[2612.39523](http://arxiv.org/abs/2612.39523)|null|\n",
+    "2612.38703": "|**2026-12-23**|**End-to-end Streaming Speaker-Attributed ASR for Continuous Audio**|Abhinav Jain et.al.|[2612.38703](http://arxiv.org/abs/2612.38703)|null|\n",
+    "2612.38649": "|**2026-12-23**|**Search-ASR: Training Speech Agents to Search for Entity-Aware Speech Recognition**|Yuezhang Peng et.al.|[2612.38649](http://arxiv.org/abs/2612.38649)|**[link](https://github.com/jackyrx/NX_search-asr)**|\n",
+    "2612.37829": "|**2026-12-22**|**Adapting Pretrained ASR Models for Brain-to-Text Decoding**|Joseph T. Costello et.al.|[2612.37829](http://arxiv.org/abs/2612.37829)|null|\n",
+    "2612.39151": "|**2026-11-09**|**Not All Token Flips Matter: Measuring Functional Fragility of Neural Speech Tokenizers**|Mohammad Khalooei et.al.|[2612.39151](http://arxiv.org/abs/2612.39151)|null|\n"
   },
   "TTS": {
     "2509.06074": "|**2025-09-07**|**Multimodal Fine-grained Context Interaction Graph Modeling for Conversational Speech Synthesis**|Zhenqi Jia et.al.|[2509.06074](http://arxiv.org/abs/2509.06074)|null|\n",
@@ -4041,9 +4048,14 @@
     "2612.36535": "|**2026-12-22**|**RAPM: Retrieval-Augmented Pragmatic Mapper for Speech-to-Speech Translation**|Xiaoyang Luo et.al.|[2612.36535](http://arxiv.org/abs/2612.36535)|null|\n",
     "2612.36477": "|**2026-12-22**|**lit-acquisition: An Open Multi-source Multilingual Biomedical Literature Acquisition System and Multi-Truth Coverage Study**|Zhengshuai Yang et.al.|[2612.36477](http://arxiv.org/abs/2612.36477)|null|\n",
     "2612.36354": "|**2026-12-22**|**Agreement Is Not Alignment: Measuring Shared Divergence in LLM Judge Panels**|Aman Singh Thakur et.al.|[2612.36354](http://arxiv.org/abs/2612.36354)|null|\n",
-    "2612.36232": "|**2026-12-22**|**Confucius4-T3PO: simulTaneous Translation via pareTo Policy Optimization**|Lixin Wu et.al.|[2612.36232](http://arxiv.org/abs/2612.36232)|**[link](https://github.com/netease-youdao/Confucius4-T3PO)**|\n",
-    "2612.35812": "|**2026-12-21**|**Diversify and Translate: On Synthetic Data Generation for Low-Resource Languages**|Sukannya Purkayastha et.al.|[2612.35812](http://arxiv.org/abs/2612.35812)|null|\n",
-    "2612.35721": "|**2026-12-21**|**Not All Safety Failures Are Alike: Dissecting Cross-Lingual Refusal Behavior**|Mayank Saxena et.al.|[2612.35721](http://arxiv.org/abs/2612.35721)|null|\n"
+    "2612.36232": "|**2026-12-22**|**Confucius4-T3PO: simulTaneous Translation via pareTo Policy Optimization**|Lixin Wu et.al.|[2612.36232](http://arxiv.org/abs/2612.36232)|null|\n",
+    "2612.35812": "|**2026-12-23**|**Diversify and Translate: On Synthetic Data Generation for Low-Resource Languages**|Sukannya Purkayastha et.al.|[2612.35812](http://arxiv.org/abs/2612.35812)|null|\n",
+    "2612.35721": "|**2026-12-21**|**Not All Safety Failures Are Alike: Dissecting Cross-Lingual Refusal Behavior**|Mayank Saxena et.al.|[2612.35721](http://arxiv.org/abs/2612.35721)|null|\n",
+    "2612.39538": "|**2026-12-23**|**Majstroj: Benchmarking Machine Translation from Classical Chinese into Esperanto with Limited Parallel Data**|Junhong Liang et.al.|[2612.39538](http://arxiv.org/abs/2612.39538)|null|\n",
+    "2612.39187": "|**2026-12-23**|**How Many Lives Does Your Cat Have? On the Objective Evaluation of Cross-Lingual Knowledge Collapse in LLMs**|Katharina Sommer et.al.|[2612.39187](http://arxiv.org/abs/2612.39187)|null|\n",
+    "2612.38906": "|**2026-12-23**|**LFBx: A Fluency Benchmark from Post-Edits and Synthetic Distractors for 23 European Languages**|Tapio Nojonen et.al.|[2612.38906](http://arxiv.org/abs/2612.38906)|null|\n",
+    "2612.38136": "|**2026-12-23**|**Geometric Regularization with Optimal Transport for Zero-Shot Cross-Lingual Question Answering**|Vinh Q. Vo et.al.|[2612.38136](http://arxiv.org/abs/2612.38136)|**[link](https://github.com/vqvbku24/Geometric-Regularization-with-Optimal-Transport-for-Zero-Shot-Cross-Lingual-Question-Answering)**|\n",
+    "2612.39152": "|**2026-12-01**|**Investigating Shared Safety Representations Across Languages and Modalities via Mechanistic Interpretability**|Abdulhady Abas Abdulla et.al.|[2612.39152](http://arxiv.org/abs/2612.39152)|null|\n"
   },
   "Small Language Models": {
     "2509.06956": "|**2025-09-08**|**H$_{2}$OT: Hierarchical Hourglass Tokenizer for Efficient Video Pose Transformers**|Wenhao Li et.al.|[2509.06956](http://arxiv.org/abs/2509.06956)|null|\n",
@@ -15110,7 +15122,11 @@
     "2612.36668": "|**2026-12-22**|**Bayesian variable selection in occupancy models: a general, automated and scalable framework**|Fabian R. Ketwaroo et.al.|[2612.36668](http://arxiv.org/abs/2612.36668)|null|\n",
     "2612.36188": "|**2026-12-22**|**SynUrbanSAT: Controllable Satellite Data Synthesis for Urban Semantic 3D Reconstruction**|Jun Jiang et.al.|[2612.36188](http://arxiv.org/abs/2612.36188)|null|\n",
     "2612.36070": "|**2026-12-22**|**Collapsed Bayesian free-knot spline regression via data augmentation**|Matthew C. Edwards et.al.|[2612.36070](http://arxiv.org/abs/2612.36070)|null|\n",
-    "2612.35926": "|**2026-12-21**|**Affordable Symmetries for Ultrafast Jet Tagging**|Patrick Odagiu et.al.|[2612.35926](http://arxiv.org/abs/2612.35926)|null|\n"
+    "2612.35926": "|**2026-12-21**|**Affordable Symmetries for Ultrafast Jet Tagging**|Patrick Odagiu et.al.|[2612.35926](http://arxiv.org/abs/2612.35926)|null|\n",
+    "2612.38970": "|**2026-12-23**|**Diffusion-Based Data Augmentation for Grapevine Disease Classification via Three-Level Token Conditioning**|Ruben Pascual et.al.|[2612.38970](http://arxiv.org/abs/2612.38970)|null|\n",
+    "2612.38933": "|**2026-12-23**|**Selective Prototypical Alignment with Negative Mixup for Multi-Positive and Unlabeled Learning**|Botai Yuan et.al.|[2612.38933](http://arxiv.org/abs/2612.38933)|null|\n",
+    "2612.38756": "|**2026-12-23**|**SVPINO: A Sensor-layout Variable Physics-informed Neural Operator for Spatial-temporal Electric Field Reconstruction**|Shiyuan Piao et.al.|[2612.38756](http://arxiv.org/abs/2612.38756)|null|\n",
+    "2612.38754": "|**2026-12-23**|**Generalizable Racing at the Limit Directly from Hardware Interaction via Reinforcement Learning**|Devdutt Subhasish et.al.|[2612.38754](http://arxiv.org/abs/2612.38754)|null|\n"
   },
   "Synthetic Generation": {
     "2509.06798": "|**2025-09-08**|**SynthDrive: Scalable Real2Sim2Real Sensor Simulation Pipeline for High-Fidelity Asset Generation and Driving Data Synthesis**|Zhengqing Chen et.al.|[2509.06798](http://arxiv.org/abs/2509.06798)|null|\n",
@@ -18577,8 +18593,12 @@
     "2612.37440": "|**2026-12-22**|**MIRAGE: Generative Modeling Beyond Pixels with Any Pretrained Vision Transformers**|Andrew Bond et.al.|[2612.37440](http://arxiv.org/abs/2612.37440)|null|\n",
     "2612.36904": "|**2026-12-22**|**HikmaProf: Design and Evaluation of an Integrated Generative AI Framework for Automated Multimodal Educational Content Generation**|Ahmed Sheikh et.al.|[2612.36904](http://arxiv.org/abs/2612.36904)|null|\n",
     "2612.35838": "|**2026-12-21**|**Joint Prediction of H$α$ Line Emission and Continuum Maps for the Nancy Grace Roman Space Telescope via Conditional Generative Adversarial Networks**|Bharath Chowdhary Nagam et.al.|[2612.35838](http://arxiv.org/abs/2612.35838)|null|\n",
-    "2612.35812": "|**2026-12-21**|**Diversify and Translate: On Synthetic Data Generation for Low-Resource Languages**|Sukannya Purkayastha et.al.|[2612.35812](http://arxiv.org/abs/2612.35812)|null|\n",
+    "2612.35812": "|**2026-12-23**|**Diversify and Translate: On Synthetic Data Generation for Low-Resource Languages**|Sukannya Purkayastha et.al.|[2612.35812](http://arxiv.org/abs/2612.35812)|null|\n",
     "2612.35789": "|**2026-12-21**|**Deconstructing Time-Series Foundation Model: From Architecture to Attribution**|Gerardo Pastrana et.al.|[2612.35789](http://arxiv.org/abs/2612.35789)|null|\n",
-    "2612.35692": "|**2026-12-21**|**Generative Auto Encoders via Picard Iterated Wasserstein Gradient Flows**|Sai Sanjay Narayanan et.al.|[2612.35692](http://arxiv.org/abs/2612.35692)|null|\n"
+    "2612.35692": "|**2026-12-21**|**Generative Auto Encoders via Picard Iterated Wasserstein Gradient Flows**|Sai Sanjay Narayanan et.al.|[2612.35692](http://arxiv.org/abs/2612.35692)|null|\n",
+    "2612.38439": "|**2026-12-23**|**Generative Co-Design for Soft-Body Locomotion**|Qiuan Yang et.al.|[2612.38439](http://arxiv.org/abs/2612.38439)|null|\n",
+    "2612.38386": "|**2026-12-23**|**Transductive Generative Modeling: Learning Robot Policies that can Extend to Unseen Conditions**|Yating Lin et.al.|[2612.38386](http://arxiv.org/abs/2612.38386)|null|\n",
+    "2612.38227": "|**2026-12-23**|**Diffusion-based Generative Modeling for Accelerating Atmospheric Data Assimilation**|Melissa Adrian et.al.|[2612.38227](http://arxiv.org/abs/2612.38227)|null|\n",
+    "2612.37989": "|**2026-12-22**|**Higher-order Lie group solvers for protein backbone generative models**|Barbora Barancikova et.al.|[2612.37989](http://arxiv.org/abs/2612.37989)|null|\n"
   }
 }
