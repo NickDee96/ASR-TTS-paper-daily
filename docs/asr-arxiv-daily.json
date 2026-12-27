@@ -2525,7 +2525,7 @@
     "2612.38790": "|**2026-12-23**|**Caesura 1.3: Adapting Conversational Text-to-Speech to Kazakh, Russian, and Code-Switched Speech**|Bagzhan Karl et.al.|[2612.38790](http://arxiv.org/abs/2612.38790)|null|\n",
     "2612.38755": "|**2026-12-23**|**LeanTTS: Compact Zero-Shot Text-to-Speech for Real-Time Streaming**|Xin Jin et.al.|[2612.38755](http://arxiv.org/abs/2612.38755)|null|\n",
     "2612.38633": "|**2026-12-23**|**VOX: Language Models Speak in Waveforms**|Albert Du et.al.|[2612.38633](http://arxiv.org/abs/2612.38633)|null|\n",
-    "2612.38581": "|**2026-12-23**|**ExpCritic: A Human-Aligned Judge Model for Speech Expressiveness via Bidirectional Synthetic Preference Augmentation**|Runchuan Ye et.al.|[2612.38581](http://arxiv.org/abs/2612.38581)|null|\n",
+    "2612.38581": "|**2026-12-23**|**ExpCritic: A Human-Aligned Judge Model for Speech Expressiveness via Bidirectional Synthetic Preference Augmentation**|Runchuan Ye et.al.|[2612.38581](http://arxiv.org/abs/2612.38581)|**[link](https://github.com/expcritic/ExpCritic-demo)**|\n",
     "2612.39974": "|**2026-12-23**|**SpeechReader: Text LLMs Understand, Edit, and Generate Speech without Ever Hearing It**|Yi-Jen Shih et.al.|[2612.39974](http://arxiv.org/abs/2612.39974)|null|\n"
   },
   "Machine Translation": {
