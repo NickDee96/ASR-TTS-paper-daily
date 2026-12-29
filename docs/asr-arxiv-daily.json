@@ -4002,7 +4002,7 @@
     "2612.11146": "|**2026-12-07**|**Morpheme Boundary Marker Placement in Korean-English Neural Machine Translation**|Jimin Ha et.al.|[2612.11146](http://arxiv.org/abs/2612.11146)|null|\n",
     "2612.10975": "|**2026-12-11**|**From Raw Text to Universal Dependencies Revisited: Monolingual Versus Multilingual Models Using Parameter-Efficient Training**|Tiberiu Boros et.al.|[2612.10975](http://arxiv.org/abs/2612.10975)|null|\n",
     "2612.10494": "|**2026-12-07**|**Language or Corpus? A Controlled Benchmark of Handcrafted and Pretrained Speech Representations for Cross-Lingual Emotion Recognition**|M Azeem ud din Babar et.al.|[2612.10494](http://arxiv.org/abs/2612.10494)|null|\n",
-    "2612.09840": "|**2026-12-06**|**Grounding the Translation of Instruction Data in a Term Bank: 1.5 Million Icelandic Conversations**|Hafsteinn Einarsson et.al.|[2612.09840](http://arxiv.org/abs/2612.09840)|null|\n",
+    "2612.09840": "|**2026-12-26**|**Grounding the Translation of Instruction Data in a Term Bank: 1.5 Million Icelandic Conversations**|Hafsteinn Einarsson et.al.|[2612.09840](http://arxiv.org/abs/2612.09840)|null|\n",
     "2612.09668": "|**2026-12-06**|**HalluSination: A Multi-Task, Multi-Domain Sinhala Hallucination Benchmark**|Madhushankha de Silva et.al.|[2612.09668](http://arxiv.org/abs/2612.09668)|null|\n",
     "2612.08513": "|**2026-12-05**|**XFLT: Exploring Techniques for Generating Cross Lingual Factually Grounded Long Text**|Bhavyajeet Singh et.al.|[2612.08513](http://arxiv.org/abs/2612.08513)|null|\n",
     "2612.08323": "|**2026-12-04**|**Speech-to-Text Translation for Swahili**|Xinyi Vicky Xiang et.al.|[2612.08323](http://arxiv.org/abs/2612.08323)|null|\n",
@@ -4064,7 +4064,10 @@
     "2612.39187": "|**2026-12-23**|**How Many Lives Does Your Cat Have? On the Objective Evaluation of Cross-Lingual Knowledge Collapse in LLMs**|Katharina Sommer et.al.|[2612.39187](http://arxiv.org/abs/2612.39187)|null|\n",
     "2612.38906": "|**2026-12-23**|**LFBx: A Fluency Benchmark from Post-Edits and Synthetic Distractors for 23 European Languages**|Tapio Nojonen et.al.|[2612.38906](http://arxiv.org/abs/2612.38906)|null|\n",
     "2612.38136": "|**2026-12-23**|**Geometric Regularization with Optimal Transport for Zero-Shot Cross-Lingual Question Answering**|Vinh Q. Vo et.al.|[2612.38136](http://arxiv.org/abs/2612.38136)|null|\n",
-    "2612.39152": "|**2026-12-01**|**Investigating Shared Safety Representations Across Languages and Modalities via Mechanistic Interpretability**|Abdulhady Abas Abdulla et.al.|[2612.39152](http://arxiv.org/abs/2612.39152)|null|\n"
+    "2612.39152": "|**2026-12-01**|**Investigating Shared Safety Representations Across Languages and Modalities via Mechanistic Interpretability**|Abdulhady Abas Abdulla et.al.|[2612.39152](http://arxiv.org/abs/2612.39152)|null|\n",
+    "2612.43431": "|**2026-12-27**|**Exploring Shared Emotion Geometry and Cross-Lingual Control through Language Calibration**|Yu-Ling Liao et.al.|[2612.43431](http://arxiv.org/abs/2612.43431)|null|\n",
+    "2612.43057": "|**2026-12-26**|**Do RWKV Models Pivot Through English? A Calibrated and Causal Study**|Vrishab Anurag Venkataraghavan et.al.|[2612.43057](http://arxiv.org/abs/2612.43057)|null|\n",
+    "2612.42199": "|**2026-12-25**|**Misattributed Confidence Intervals in Cross-Lingual Medical Editing: A Within-Report Test of Evidence Selection and Verification**|Bing Wu et.al.|[2612.42199](http://arxiv.org/abs/2612.42199)|null|\n"
   },
   "Small Language Models": {
     "2509.06956": "|**2025-09-08**|**H$_{2}$OT: Hierarchical Hourglass Tokenizer for Efficient Video Pose Transformers**|Wenhao Li et.al.|[2509.06956](http://arxiv.org/abs/2509.06956)|null|\n",
@@ -15189,10 +15192,15 @@
     "2612.38933": "|**2026-12-23**|**Selective Prototypical Alignment with Negative Mixup for Multi-Positive and Unlabeled Learning**|Botai Yuan et.al.|[2612.38933](http://arxiv.org/abs/2612.38933)|null|\n",
     "2612.38756": "|**2026-12-23**|**SVPINO: A Sensor-layout Variable Physics-informed Neural Operator for Spatial-temporal Electric Field Reconstruction**|Shiyuan Piao et.al.|[2612.38756](http://arxiv.org/abs/2612.38756)|null|\n",
     "2612.38754": "|**2026-12-23**|**Generalizable Racing at the Limit Directly from Hardware Interaction via Reinforcement Learning**|Devdutt Subhasish et.al.|[2612.38754](http://arxiv.org/abs/2612.38754)|null|\n",
-    "2612.41405": "|**2026-12-24**|**Discriminative Flow Matching: A Teacher-Guided Feature Regularize**|Om Govind Jha et.al.|[2612.41405](http://arxiv.org/abs/2612.41405)|null|\n",
+    "2612.41405": "|**2026-12-25**|**Discriminative Flow Matching: A Teacher-Guided Feature Regularizer**|Om Govind Jha et.al.|[2612.41405](http://arxiv.org/abs/2612.41405)|null|\n",
     "2612.40673": "|**2026-12-24**|**Reference-based multiple imputation for semicontinuous longitudinal outcomes**|Divan Aristo Burger et.al.|[2612.40673](http://arxiv.org/abs/2612.40673)|null|\n",
     "2612.40426": "|**2026-12-24**|**Transformer-Enhanced Quantum-Inspired Small-World Deep Echo State Network for Speech Emotion Recognition**|Hafiz Arslan Ramzan et.al.|[2612.40426](http://arxiv.org/abs/2612.40426)|null|\n",
-    "2612.40568": "|**2026-12-23**|**An Agentic Framework with Band-Targeted Conditional Diffusion Augmentation for Predicting Episodic Peak Aquifer Recharge Events Critical for Groundwater Sustainability**|Pramod Lekhak et.al.|[2612.40568](http://arxiv.org/abs/2612.40568)|null|\n"
+    "2612.40568": "|**2026-12-23**|**An Agentic Framework with Band-Targeted Conditional Diffusion Augmentation for Predicting Episodic Peak Aquifer Recharge Events Critical for Groundwater Sustainability**|Pramod Lekhak et.al.|[2612.40568](http://arxiv.org/abs/2612.40568)|null|\n",
+    "2612.44148": "|**2026-12-28**|**EgoTUI: Egocentric Tactile Universal Interface from Human to Humanoid**|Junhang Wei et.al.|[2612.44148](http://arxiv.org/abs/2612.44148)|null|\n",
+    "2612.44093": "|**2026-12-28**|**Generative Multi-Objective Inverse Design of Thin-Walled Structures**|Yijing Zhou et.al.|[2612.44093](http://arxiv.org/abs/2612.44093)|null|\n",
+    "2612.43775": "|**2026-12-27**|**DesignX: Coding and Generation for Recommendation-Based Visual Design**|Bin Xia et.al.|[2612.43775](http://arxiv.org/abs/2612.43775)|null|\n",
+    "2612.43599": "|**2026-12-27**|**Reshaping the Network Data Lifecycle with Generative AI**|Xuanhao Luo et.al.|[2612.43599](http://arxiv.org/abs/2612.43599)|null|\n",
+    "2612.41928": "|**2026-12-25**|**FADGS-PSS: Feature Augmentation on Divergent Geodesic Surface in the Pre-Shape Space**|Gan Hu et.al.|[2612.41928](http://arxiv.org/abs/2612.41928)|null|\n"
   },
   "Synthetic Generation": {
     "2509.06798": "|**2025-09-08**|**SynthDrive: Scalable Real2Sim2Real Sensor Simulation Pipeline for High-Fidelity Asset Generation and Driving Data Synthesis**|Zhengqing Chen et.al.|[2509.06798](http://arxiv.org/abs/2509.06798)|null|\n",
@@ -18674,6 +18682,20 @@
     "2612.40400": "|**2026-12-24**|**A Scalable Deep Graph Generative Framework for Digital Twin Networks**|Resul Tugay et.al.|[2612.40400](http://arxiv.org/abs/2612.40400)|null|\n",
     "2612.40392": "|**2026-12-24**|**Diversity-Aware Genetic Sampling with Machine Learned Interatomic Potential Aided Generative Low-Energy Structure Search of Chemically Disordered Alloy**|Suman Chabri et.al.|[2612.40392](http://arxiv.org/abs/2612.40392)|null|\n",
     "2612.39824": "|**2026-12-23**|**Design and Analysis of Nano Medical Foundation Models**|Yen-Che Hsiao et.al.|[2612.39824](http://arxiv.org/abs/2612.39824)|null|\n",
-    "2612.40012": "|**2026-12-22**|**A Massive Crossover Approach for Evolutionary Optimization of Generative Models**|Yidi Ke et.al.|[2612.40012](http://arxiv.org/abs/2612.40012)|null|\n"
+    "2612.40012": "|**2026-12-22**|**A Massive Crossover Approach for Evolutionary Optimization of Generative Models**|Yidi Ke et.al.|[2612.40012](http://arxiv.org/abs/2612.40012)|null|\n",
+    "2612.43982": "|**2026-12-27**|**How physically faithful are generative models of turbulent scalar transport over an open cavity?**|Olga Majlingova et.al.|[2612.43982](http://arxiv.org/abs/2612.43982)|null|\n",
+    "2612.43729": "|**2026-12-27**|**FreqGen: Online Continual EEG Decoding with Frequency Guided Generative Replay**|Rahma Aroua et.al.|[2612.43729](http://arxiv.org/abs/2612.43729)|null|\n",
+    "2612.43498": "|**2026-12-27**|**Learning to sample: generative models for complex statistical physics systems**|Luca Maria Del Bono et.al.|[2612.43498](http://arxiv.org/abs/2612.43498)|null|\n",
+    "2612.43420": "|**2026-12-27**|**FloodGate: Request Reordering and Throttled Admission for Offline LLM Batch Inference**|Huibing Dong et.al.|[2612.43420](http://arxiv.org/abs/2612.43420)|null|\n",
+    "2612.43276": "|**2026-12-27**|**SynthASD: Synthetic Data Generation and Selection for Anomalous Sound Detection**|Wenrui Liang et.al.|[2612.43276](http://arxiv.org/abs/2612.43276)|null|\n",
+    "2612.43229": "|**2026-12-27**|**Crystal Topology as a Prior for Generative Materials Design**|Rundong Yao et.al.|[2612.43229](http://arxiv.org/abs/2612.43229)|null|\n",
+    "2612.43021": "|**2026-12-26**|**MidRobo: Verifiable Data Synthesis and Mid-Training for Embodied Coding Agents**|Hengyu Shi et.al.|[2612.43021](http://arxiv.org/abs/2612.43021)|null|\n",
+    "2612.42909": "|**2026-12-26**|**An End-to-End Error Analysis of MeanFlow for One-Step Generative Modeling**|Xiaoyu Wang et.al.|[2612.42909](http://arxiv.org/abs/2612.42909)|null|\n",
+    "2612.42481": "|**2026-12-26**|**Automated virtual forest reconstruction from terrestrial lidar for radiative transfer simulation and synthetic data generation**|Wouter A. J. Van den Broeck et.al.|[2612.42481](http://arxiv.org/abs/2612.42481)|null|\n",
+    "2612.42120": "|**2026-12-25**|**The Impact of Input Quality and Structure on Factual Accuracy in Neural Data-to-Text Generation from Complex Data**|Barkavi Sundararajan et.al.|[2612.42120](http://arxiv.org/abs/2612.42120)|null|\n",
+    "2612.42019": "|**2026-12-25**|**FoMo: Generative 4D Morphing for Motion Tracking**|Yuzhuo Ao et.al.|[2612.42019](http://arxiv.org/abs/2612.42019)|null|\n",
+    "2612.41993": "|**2026-12-25**|**From Metals to Chips to Compute: Preregistered Tail Forecasts and Shock Cascades with a Topology-Conditioned Generative Model**|Jayabrata Bhaduri et.al.|[2612.41993](http://arxiv.org/abs/2612.41993)|null|\n",
+    "2612.41774": "|**2026-12-25**|**Channel-Consistent Generative Video Transmission With Adaptive Receiver-Side Refinement**|Xuyang Chen et.al.|[2612.41774](http://arxiv.org/abs/2612.41774)|null|\n",
+    "2612.41513": "|**2026-12-24**|**JETO: Joint Estimation of Treatment Assignment and Outcomes for Heterogeneous Treatment Effect Analysis**|Stanislav R. Kirpichenko et.al.|[2612.41513](http://arxiv.org/abs/2612.41513)|null|\n"
   }
 }
