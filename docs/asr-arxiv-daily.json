@@ -1476,7 +1476,7 @@
     "2612.29100": "|**2026-12-17**|**Fit for Purpose? Multi-Stakeholder Perspectives on Evaluations of Language-Based AI in Policing**|Mackenzie Jorgensen et.al.|[2612.29100](http://arxiv.org/abs/2612.29100)|null|\n",
     "2612.31146": "|**2026-12-18**|**FlashTransducer: Memory-Efficient RNN-T with IO Awareness**|Matthew Zhang et.al.|[2612.31146](http://arxiv.org/abs/2612.31146)|null|\n",
     "2612.30247": "|**2026-12-22**|**Towards End-to-End Conversational Multi-Talker Speech-to-Speech Translation**|Haoyuan Yang et.al.|[2612.30247](http://arxiv.org/abs/2612.30247)|null|\n",
-    "2612.32383": "|**2026-12-19**|**LiveAct: A Lightweight Agentic Full-Duplex Speech-to-Speech Framework**|Shoutao Guo et.al.|[2612.32383](http://arxiv.org/abs/2612.32383)|null|\n",
+    "2612.32383": "|**2026-12-29**|**AgenticDuplex: A Lightweight Agentic Full-Duplex Speech-to-Speech Framework**|Shoutao Guo et.al.|[2612.32383](http://arxiv.org/abs/2612.32383)|null|\n",
     "2612.34134": "|**2026-12-21**|**SoK: Listen, Reason, Bypass -- Revisiting Audio CAPTCHA Security in the Era of Large Audio-Language Models**|Yu Dai et.al.|[2612.34134](http://arxiv.org/abs/2612.34134)|null|\n",
     "2612.37299": "|**2026-12-22**|**TEA: Trusted Evaluation through Attestation for Verifiable Distributed Speech Model Benchmarking**|Jing Peng et.al.|[2612.37299](http://arxiv.org/abs/2612.37299)|null|\n",
     "2612.37259": "|**2026-12-22**|**An end-to-end speech accent recognition method based on hybrid CTC/attention transformer ASR**|Qiang Gao et.al.|[2612.37259](http://arxiv.org/abs/2612.37259)|null|\n",
@@ -1503,7 +1503,9 @@
     "2612.42382": "|**2026-12-25**|**Speech-LLM for Faithful Disfluency-aware L2 Transcription**|Charlotte Zhu et.al.|[2612.42382](http://arxiv.org/abs/2612.42382)|null|\n",
     "2612.41906": "|**2026-12-25**|**Hypothesis Clustering and Merging with Metadata Token for Recognizing Real Multi-talker Speech**|Osamu Take et.al.|[2612.41906](http://arxiv.org/abs/2612.41906)|null|\n",
     "2612.41905": "|**2026-12-25**|**Diversity-aware Sequential Speaker Enumeration for Efficient Hypothesis Clustering and Merging in Multi-talker ASR**|Osamu Take et.al.|[2612.41905](http://arxiv.org/abs/2612.41905)|null|\n",
-    "2612.41478": "|**2026-12-24**|**Accent Bias in Automatic Speech Recognition for South and Southeast Asian English Speakers**|Hasini Jasthi et.al.|[2612.41478](http://arxiv.org/abs/2612.41478)|null|\n"
+    "2612.41478": "|**2026-12-24**|**Accent Bias in Automatic Speech Recognition for South and Southeast Asian English Speakers**|Hasini Jasthi et.al.|[2612.41478](http://arxiv.org/abs/2612.41478)|null|\n",
+    "2612.46818": "|**2026-12-29**|**Long-Context Adaptation and Test-Time Self-Training for ASR on Dysarthric Speech**|Robert Flynn et.al.|[2612.46818](http://arxiv.org/abs/2612.46818)|null|\n",
+    "2612.46020": "|**2026-12-29**|**ToNiC: Tone-Noise Correction With Annotation Channels Estimated From Repeated Transcriptions for Fongbe Speech Recognition**|Mikaël A. Mousse et.al.|[2612.46020](http://arxiv.org/abs/2612.46020)|null|\n"
   },
   "TTS": {
     "2509.06074": "|**2025-09-07**|**Multimodal Fine-grained Context Interaction Graph Modeling for Conversational Speech Synthesis**|Zhenqi Jia et.al.|[2509.06074](http://arxiv.org/abs/2509.06074)|null|\n",
@@ -3894,14 +3896,14 @@
     "2610.14756": "|**2026-10-10**|**Amharic-English Cross-Language Question Answering Using Statistical Machine Translation, Named Entity Recognition, and Semantic Indexing**|Emebet Bekele et.al.|[2610.14756](http://arxiv.org/abs/2610.14756)|null|\n",
     "2610.19945": "|**2026-10-14**|**Does Machine Translation Retain Media Bias?**|Silvia V. Gargova et.al.|[2610.19945](http://arxiv.org/abs/2610.19945)|null|\n",
     "2610.19758": "|**2026-10-14**|**Qwen-MT-Lumen at WMT2026: Instruction-Specialized Translation via Quality-Aware Training and On-Policy Distillation**|Hao Wang et.al.|[2610.19758](http://arxiv.org/abs/2610.19758)|null|\n",
-    "2610.19638": "|**2026-10-14**|**J-tau: A Fully Localized Japanese Benchmark for Tool-Agent-User Interaction**|Chihiro Yano et.al.|[2610.19638](http://arxiv.org/abs/2610.19638)|null|\n",
+    "2610.19638": "|**2026-10-14**|**J-tau: A Fully Localized Japanese Benchmark for Tool-Agent-User Interaction**|Chihiro Yano et.al.|[2610.19638](http://arxiv.org/abs/2610.19638)|**[link](https://github.com/sbintuitions/j-tau-bench)**|\n",
     "2610.19528": "|**2026-10-14**|**Retrieve What Helps, Only When It Helps: Agentic Reinforcement Learning for Selective Retrieval-Augmented Machine Translation**|Shijun Li et.al.|[2610.19528](http://arxiv.org/abs/2610.19528)|null|\n",
     "2610.19003": "|**2026-10-13**|**Evaluating Large Language Models for Multilingual Abstractive Summarization: A Comprehensive Study of English and Bengali**|Khan Mahi Al Atahar et.al.|[2610.19003](http://arxiv.org/abs/2610.19003)|null|\n",
     "2610.22110": "|**2026-10-15**|**Unfragmenting Nawatl NMT: Single-Variant Specialization for Masewalkopa**|Luis A. Mercado-Campos et.al.|[2610.22110](http://arxiv.org/abs/2610.22110)|null|\n",
     "2610.21799": "|**2026-10-15**|**Behavioral Forgetting Is Not Privacy in Machine Unlearning**|Tyler Lizzo et.al.|[2610.21799](http://arxiv.org/abs/2610.21799)|null|\n",
     "2610.21456": "|**2026-10-15**|**Translation Circuit Discovery and Targeted Optimization for Low-Resource Multilingual Translation**|Atai Waris Khan et.al.|[2610.21456](http://arxiv.org/abs/2610.21456)|null|\n",
-    "2610.20859": "|**2026-10-14**|**Does Morphological Correctness Matter for Tokenization? A Scrambled Control Study in Tagalog**|Abdul Rehman Antall et.al.|[2610.20859](http://arxiv.org/abs/2610.20859)|null|\n",
-    "2610.20808": "|**2026-11-18**|**PRISM: Transfer and Limits of Activation Interventions in Tool-Calling Language Models**|Giovana Kerche Bonás et.al.|[2610.20808](http://arxiv.org/abs/2610.20808)|null|\n",
+    "2610.20859": "|**2026-10-14**|**Does Morphological Correctness Matter for Tokenization? A Scrambled Control Study in Tagalog**|Abdul Rehman Antall et.al.|[2610.20859](http://arxiv.org/abs/2610.20859)|**[link](https://github.com/AbdulRehmanAntall/morphaustro-tok)**|\n",
+    "2610.20808": "|**2026-11-18**|**PRISM: Transfer and Limits of Activation Interventions in Tool-Calling Language Models**|Giovana Kerche Bonás et.al.|[2610.20808](http://arxiv.org/abs/2610.20808)|**[link](https://github.com/GiKerche/prism)**|\n",
     "2610.23807": "|**2026-10-16**|**Steering beyond Language: Improving Multilingual Training-Free Text Embeddings via Paired-Residual Subspace Removal**|Ailiang Lin et.al.|[2610.23807](http://arxiv.org/abs/2610.23807)|null|\n",
     "2610.22562": "|**2026-10-15**|**Evolutionary Informed Translation from Protein to Nucleic Acid Sequence**|Anna Hart et.al.|[2610.22562](http://arxiv.org/abs/2610.22562)|null|\n",
     "2610.26155": "|**2026-10-19**|**DeepSEA: A Multilingual Evaluation Benchmark for Southeast Asia**|Jiuzhou Han et.al.|[2610.26155](http://arxiv.org/abs/2610.26155)|null|\n",
@@ -4084,7 +4086,8 @@
     "2612.43057": "|**2026-12-26**|**Do RWKV Models Pivot Through English? A Calibrated and Causal Study**|Vrishab Anurag Venkataraghavan et.al.|[2612.43057](http://arxiv.org/abs/2612.43057)|null|\n",
     "2612.42199": "|**2026-12-25**|**Misattributed Confidence Intervals in Cross-Lingual Medical Editing: A Within-Report Test of Evidence Selection and Verification**|Bing Wu et.al.|[2612.42199](http://arxiv.org/abs/2612.42199)|null|\n",
     "2612.44887": "|**2026-12-28**|**Safety Doesn't Translate: Cross-Lingual Safety Degradation in VLM-Controlled Robots**|Dmitrii Korotaev et.al.|[2612.44887](http://arxiv.org/abs/2612.44887)|null|\n",
-    "2612.44844": "|**2026-12-28**|**MT-Marathon: Towards Benchmarking Long-Horizon Agentic Translation**|Minghao Wu et.al.|[2612.44844](http://arxiv.org/abs/2612.44844)|null|\n"
+    "2612.44844": "|**2026-12-28**|**MT-Marathon: Towards Benchmarking Long-Horizon Agentic Translation**|Minghao Wu et.al.|[2612.44844](http://arxiv.org/abs/2612.44844)|null|\n",
+    "2612.46697": "|**2026-12-29**|**RhaetoChat: Post-edited Chat Data for Rhaeto-Romance Languages**|Angela Heldstab et.al.|[2612.46697](http://arxiv.org/abs/2612.46697)|null|\n"
   },
   "Small Language Models": {
     "2509.06956": "|**2025-09-08**|**H$_{2}$OT: Hierarchical Hourglass Tokenizer for Efficient Video Pose Transformers**|Wenhao Li et.al.|[2509.06956](http://arxiv.org/abs/2509.06956)|null|\n",
@@ -15287,7 +15290,11 @@
     "2612.45204": "|**2026-12-28**|**Data-Computed Low-Order Predictors as Inductive Biases for Neural Network Training**|A. Constantin et.al.|[2612.45204](http://arxiv.org/abs/2612.45204)|null|\n",
     "2612.45047": "|**2026-12-28**|**Cross-impact random fields: Hierarchical Bayesian inference for discrete scenario distributions from expert panels**|Yuri Calleo et.al.|[2612.45047](http://arxiv.org/abs/2612.45047)|null|\n",
     "2612.44835": "|**2026-12-28**|**Continuous Diffusion-based Raw Noise Augmentation for Image Denoising**|Hao Wang et.al.|[2612.44835](http://arxiv.org/abs/2612.44835)|null|\n",
-    "2612.44212": "|**2026-12-28**|**UltraHapSense: Simultaneous Ultrasonic Mid-Air Haptics and Hand Localization with Ultrasonic Transducer Array**|Changhyeon Park et.al.|[2612.44212](http://arxiv.org/abs/2612.44212)|null|\n"
+    "2612.44212": "|**2026-12-28**|**UltraHapSense: Simultaneous Ultrasonic Mid-Air Haptics and Hand Localization with Ultrasonic Transducer Array**|Changhyeon Park et.al.|[2612.44212](http://arxiv.org/abs/2612.44212)|null|\n",
+    "2612.47103": "|**2026-12-29**|**Extraction of Adverse Drug Events Using Knowledge-enhanced Transformer-based Models**|Yu Geng et.al.|[2612.47103](http://arxiv.org/abs/2612.47103)|null|\n",
+    "2612.47046": "|**2026-12-29**|**DyBenchEval: A Comprehensive Evaluation Suite for Measuring LLM-as-Dynamic-Benchmarker**|Pei Ke et.al.|[2612.47046](http://arxiv.org/abs/2612.47046)|null|\n",
+    "2612.46438": "|**2026-12-29**|**Augmented Satellite Image Change Detection with Disentangled Invertible Networks**|Hichem Sahbi et.al.|[2612.46438](http://arxiv.org/abs/2612.46438)|null|\n",
+    "2612.45770": "|**2026-12-29**|**Beyond Region Mixing: RetinaMorph for Constraint-Preserving Lesion Augmentation in Retinal OCT**|Yue Zhang et.al.|[2612.45770](http://arxiv.org/abs/2612.45770)|null|\n"
   },
   "Synthetic Generation": {
     "2509.06798": "|**2025-09-08**|**SynthDrive: Scalable Real2Sim2Real Sensor Simulation Pipeline for High-Fidelity Asset Generation and Driving Data Synthesis**|Zhengqing Chen et.al.|[2509.06798](http://arxiv.org/abs/2509.06798)|null|\n",
@@ -18784,10 +18791,15 @@
     "2612.41993": "|**2026-12-25**|**From Metals to Chips to Compute: Preregistered Tail Forecasts and Shock Cascades with a Topology-Conditioned Generative Model**|Jayabrata Bhaduri et.al.|[2612.41993](http://arxiv.org/abs/2612.41993)|null|\n",
     "2612.41774": "|**2026-12-25**|**Channel-Consistent Generative Video Transmission With Adaptive Receiver-Side Refinement**|Xuyang Chen et.al.|[2612.41774](http://arxiv.org/abs/2612.41774)|null|\n",
     "2612.41513": "|**2026-12-24**|**JETO: Joint Estimation of Treatment Assignment and Outcomes for Heterogeneous Treatment Effect Analysis**|Stanislav R. Kirpichenko et.al.|[2612.41513](http://arxiv.org/abs/2612.41513)|null|\n",
-    "2612.45296": "|**2026-12-28**|**OMNIVIA Technical Report**|Maxim Smolyakov et.al.|[2612.45296](http://arxiv.org/abs/2612.45296)|null|\n",
+    "2612.45296": "|**2026-12-28**|**OMNIVIA Technical Report**|Maxim Smolyakov et.al.|[2612.45296](http://arxiv.org/abs/2612.45296)|**[link](https://github.com/LyLyTM/omnivia-lab)**|\n",
     "2612.45200": "|**2026-12-28**|**Inverse Identification of the Deborah Number in Non-Isothermal Rolie-Poly Melt Spinning Using Physics-informed neural networks**|Sourav Banerjee et.al.|[2612.45200](http://arxiv.org/abs/2612.45200)|null|\n",
     "2612.44819": "|**2026-12-28**|**MagpieBridge: Multi-Topology-Aware Generative Paths for Integer-Step Exploration of Interior Permanent-Magnet Synchronous Motor Designs**|Leekyo Jeong et.al.|[2612.44819](http://arxiv.org/abs/2612.44819)|null|\n",
     "2612.44269": "|**2026-12-28**|**SynthGD: Leveraging Image Generation for Synthetic Graphic Design Data**|Julian Jorge Andrade Guerreiro et.al.|[2612.44269](http://arxiv.org/abs/2612.44269)|null|\n",
-    "2612.44194": "|**2026-12-28**|**JEPGeR: Joint-Embedding Prediction for 3D Fetal Brain MRI Generation from Radiology Reports**|Yijin Li et.al.|[2612.44194](http://arxiv.org/abs/2612.44194)|null|\n"
+    "2612.44194": "|**2026-12-28**|**JEPGeR: Joint-Embedding Prediction for 3D Fetal Brain MRI Generation from Radiology Reports**|Yijin Li et.al.|[2612.44194](http://arxiv.org/abs/2612.44194)|null|\n",
+    "2612.46786": "|**2026-12-29**|**Step-Opt++: Evolutionary Data Synthesis and Solver-Verified Learning for LLM-Based Optimization Modeling**|Junran Pan et.al.|[2612.46786](http://arxiv.org/abs/2612.46786)|null|\n",
+    "2612.46295": "|**2026-12-29**|**HandVista: Scaling and Diversifying 3D Hand Pose Data through Rendering-Conditioned Image Generation**|Jinglei Zhang et.al.|[2612.46295](http://arxiv.org/abs/2612.46295)|null|\n",
+    "2612.46294": "|**2026-12-29**|**LegatoServe: Goodput-Optimized Serving for Real-Time Streaming Text-to-Speech**|Fei Fang et.al.|[2612.46294](http://arxiv.org/abs/2612.46294)|null|\n",
+    "2612.46062": "|**2026-12-29**|**Optimal Calibration and Power Limits for Large Language Model Watermark Detection**|Caixing Wang et.al.|[2612.46062](http://arxiv.org/abs/2612.46062)|null|\n",
+    "2612.45402": "|**2026-12-27**|**Financial Time-Series Generation: A Systematic Survey of Taxonomy, Evaluation, Datasets, and Open Challenges**|Yingxiao Zhang et.al.|[2612.45402](http://arxiv.org/abs/2612.45402)|null|\n"
   }
 }
