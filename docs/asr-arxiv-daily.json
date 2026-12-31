@@ -1498,14 +1498,16 @@
     "2612.45239": "|**2026-12-28**|**OmniRUA: A Unified Model for Real-Time and Full-Duplex Robot-Use Agents**|Yixiang Zhu et.al.|[2612.45239](http://arxiv.org/abs/2612.45239)|**[link](https://github.com/boss-server-ops/OmniRUA)**|\n",
     "2612.45150": "|**2026-12-28**|**When CTC With Shallow N-Gram Fusion Outscores TDT: A Case Study in Vietnamese Speech Recognition**|Anupam Purwar et.al.|[2612.45150](http://arxiv.org/abs/2612.45150)|null|\n",
     "2612.44355": "|**2026-12-28**|**Do Situational Severity Tiers for ASR Errors Match Human Judgment?: A Controlled Single-Error Study of Japanese Business Conversations**|Taishi Yamaoka et.al.|[2612.44355](http://arxiv.org/abs/2612.44355)|null|\n",
-    "2612.44178": "|**2026-12-28**|**Variational Bayesian Inference with Multi-Aspect Neural Guidance for Speech Dereverberation**|Pengyu Wang et.al.|[2612.44178](http://arxiv.org/abs/2612.44178)|**[link](https://github.com/Audio-WestlakeU/VING)**|\n",
+    "2612.44178": "|**2026-12-28**|**Variational Bayesian Inference with Multi-Aspect Neural Guidance for Speech Dereverberation**|Pengyu Wang et.al.|[2612.44178](http://arxiv.org/abs/2612.44178)|null|\n",
     "2612.43485": "|**2026-12-27**|**Learning Progressive Frame Compression in Speech Encoders**|Hosein Mohebbi et.al.|[2612.43485](http://arxiv.org/abs/2612.43485)|null|\n",
     "2612.42382": "|**2026-12-25**|**Speech-LLM for Faithful Disfluency-aware L2 Transcription**|Charlotte Zhu et.al.|[2612.42382](http://arxiv.org/abs/2612.42382)|null|\n",
     "2612.41906": "|**2026-12-25**|**Hypothesis Clustering and Merging with Metadata Token for Recognizing Real Multi-talker Speech**|Osamu Take et.al.|[2612.41906](http://arxiv.org/abs/2612.41906)|null|\n",
     "2612.41905": "|**2026-12-25**|**Diversity-aware Sequential Speaker Enumeration for Efficient Hypothesis Clustering and Merging in Multi-talker ASR**|Osamu Take et.al.|[2612.41905](http://arxiv.org/abs/2612.41905)|null|\n",
     "2612.41478": "|**2026-12-24**|**Accent Bias in Automatic Speech Recognition for South and Southeast Asian English Speakers**|Hasini Jasthi et.al.|[2612.41478](http://arxiv.org/abs/2612.41478)|null|\n",
     "2612.46818": "|**2026-12-29**|**Long-Context Adaptation and Test-Time Self-Training for ASR on Dysarthric Speech**|Robert Flynn et.al.|[2612.46818](http://arxiv.org/abs/2612.46818)|null|\n",
-    "2612.46020": "|**2026-12-29**|**ToNiC: Tone-Noise Correction With Annotation Channels Estimated From Repeated Transcriptions for Fongbe Speech Recognition**|Mikaël A. Mousse et.al.|[2612.46020](http://arxiv.org/abs/2612.46020)|null|\n"
+    "2612.46020": "|**2026-12-29**|**ToNiC: Tone-Noise Correction With Annotation Channels Estimated From Repeated Transcriptions for Fongbe Speech Recognition**|Mikaël A. Mousse et.al.|[2612.46020](http://arxiv.org/abs/2612.46020)|null|\n",
+    "2612.48071": "|**2026-12-30**|**Prefix-Conditioned Acoustic Shortlist Reranking for Speculative ASR**|Yifan Li et.al.|[2612.48071](http://arxiv.org/abs/2612.48071)|null|\n",
+    "2612.47781": "|**2026-12-30**|**T-Audio: An Audio Large Language Model with Enhanced Tool Use**|Yilin Chen et.al.|[2612.47781](http://arxiv.org/abs/2612.47781)|null|\n"
   },
   "TTS": {
     "2509.06074": "|**2025-09-07**|**Multimodal Fine-grained Context Interaction Graph Modeling for Conversational Speech Synthesis**|Zhenqi Jia et.al.|[2509.06074](http://arxiv.org/abs/2509.06074)|null|\n",
