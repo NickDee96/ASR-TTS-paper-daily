@@ -2540,7 +2540,7 @@
     "2612.38633": "|**2026-12-23**|**VOX: Language Models Speak in Waveforms**|Albert Du et.al.|[2612.38633](http://arxiv.org/abs/2612.38633)|null|\n",
     "2612.38581": "|**2026-12-23**|**ExpCritic: A Human-Aligned Judge Model for Speech Expressiveness via Bidirectional Synthetic Preference Augmentation**|Runchuan Ye et.al.|[2612.38581](http://arxiv.org/abs/2612.38581)|null|\n",
     "2612.39974": "|**2026-12-23**|**SpeechReader: Text LLMs Understand, Edit, and Generate Speech without Ever Hearing It**|Yi-Jen Shih et.al.|[2612.39974](http://arxiv.org/abs/2612.39974)|null|\n",
-    "2612.44721": "|**2026-12-29**|**LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex**|Haoxing Chen et.al.|[2612.44721](http://arxiv.org/abs/2612.44721)|null|\n",
+    "2612.44721": "|**2026-12-30**|**LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex**|Haoxing Chen et.al.|[2612.44721](http://arxiv.org/abs/2612.44721)|null|\n",
     "2612.44674": "|**2026-12-28**|**AthenaTTS-Bench: Evaluation Framework for Complex Linguistic Challenges in Modern Greek**|Georgios Syllas et.al.|[2612.44674](http://arxiv.org/abs/2612.44674)|null|\n",
     "2612.43749": "|**2026-12-27**|**PACT-TTS: Learning to Coordinate Parallel Decisions for One-Pass Speech Synthesis**|Wenxu Jia et.al.|[2612.43749](http://arxiv.org/abs/2612.43749)|null|\n",
     "2612.42632": "|**2026-12-26**|**SpeechScript: Text-to-Speech as Program Generation**|Zhisheng Zheng et.al.|[2612.42632](http://arxiv.org/abs/2612.42632)|null|\n",
@@ -4068,8 +4068,8 @@
     "2612.28201": "|**2026-12-17**|**MMAX-ja: A Japanese Audio Benchmark that Localizes, Extends, and Audits Its Source Benchmarks**|Daisuke Niizumi et.al.|[2612.28201](http://arxiv.org/abs/2612.28201)|null|\n",
     "2612.27812": "|**2026-12-17**|**How Language Structure Shapes Cross-Lingual Model Merging**|William Lane et.al.|[2612.27812](http://arxiv.org/abs/2612.27812)|null|\n",
     "2612.31077": "|**2026-12-18**|**Multiple frozen encoders with language nuisance projection and supervised contrastive alignment for cross-lingual face-voice association**|Mubashra Fayyaz et.al.|[2612.31077](http://arxiv.org/abs/2612.31077)|null|\n",
-    "2612.30044": "|**2026-12-18**|**How Well Can LLMs Translate Emergency Warnings? An Evaluation of Translation Quality Using Human Error Annotations**|Kemal Kurniawan et.al.|[2612.30044](http://arxiv.org/abs/2612.30044)|**[link](https://github.com/kmkurn/llm-emergency-warnings)**|\n",
-    "2612.29724": "|**2026-12-22**|**Zero-LLM Cross-Lingual Graph-Constrained MCP Dispatch: Non-Bijective Statutory Chaining, Split-Conformal Abstention, and the Linear-Readout Expressivity Dichotomy**|Madhulatha Mandarapu et.al.|[2612.29724](http://arxiv.org/abs/2612.29724)|**[link](https://github.com/samyama-ai/jansetu-graph)**|\n",
+    "2612.30044": "|**2026-12-18**|**How Well Can LLMs Translate Emergency Warnings? An Evaluation of Translation Quality Using Human Error Annotations**|Kemal Kurniawan et.al.|[2612.30044](http://arxiv.org/abs/2612.30044)|null|\n",
+    "2612.29724": "|**2026-12-22**|**Zero-LLM Cross-Lingual Graph-Constrained MCP Dispatch: Non-Bijective Statutory Chaining, Split-Conformal Abstention, and the Linear-Readout Expressivity Dichotomy**|Madhulatha Mandarapu et.al.|[2612.29724](http://arxiv.org/abs/2612.29724)|null|\n",
     "2612.32964": "|**2026-12-20**|**Zero-Shot Cross-Lingual Face-Voice Association from Few Training Identities**|Kapardi Mallampalli et.al.|[2612.32964](http://arxiv.org/abs/2612.32964)|null|\n",
     "2612.32357": "|**2026-12-19**|**CLV-ID: Cross-Lingual Verification for Detecting AI-Generated Text Forgeries in Multilingual Identity Documents**|Gourab Das et.al.|[2612.32357](http://arxiv.org/abs/2612.32357)|null|\n",
     "2612.32274": "|**2026-12-19**|**TranslActive: Supporting Translators' Active Intervention in Machine Translation with LLMs**|Junhyeong Hwangbo et.al.|[2612.32274](http://arxiv.org/abs/2612.32274)|null|\n",
@@ -4091,7 +4091,10 @@
     "2612.42199": "|**2026-12-25**|**Misattributed Confidence Intervals in Cross-Lingual Medical Editing: A Within-Report Test of Evidence Selection and Verification**|Bing Wu et.al.|[2612.42199](http://arxiv.org/abs/2612.42199)|null|\n",
     "2612.44887": "|**2026-12-28**|**Safety Doesn't Translate: Cross-Lingual Safety Degradation in VLM-Controlled Robots**|Dmitrii Korotaev et.al.|[2612.44887](http://arxiv.org/abs/2612.44887)|null|\n",
     "2612.44844": "|**2026-12-28**|**MT-Marathon: Towards Benchmarking Long-Horizon Agentic Translation**|Minghao Wu et.al.|[2612.44844](http://arxiv.org/abs/2612.44844)|null|\n",
-    "2612.46697": "|**2026-12-29**|**RhaetoChat: Post-edited Chat Data for Rhaeto-Romance Languages**|Angela Heldstab et.al.|[2612.46697](http://arxiv.org/abs/2612.46697)|null|\n"
+    "2612.46697": "|**2026-12-29**|**RhaetoChat: Post-edited Chat Data for Rhaeto-Romance Languages**|Angela Heldstab et.al.|[2612.46697](http://arxiv.org/abs/2612.46697)|null|\n",
+    "2612.48416": "|**2026-12-30**|**Contrastive Strategy Geometry,Soft-Prompt Conditioning, and Fail-Closed Routing for Multilingual Jailbreak Defense**|Arka Dutta et.al.|[2612.48416](http://arxiv.org/abs/2612.48416)|null|\n",
+    "2612.47643": "|**2026-12-30**|**Revisiting Cross-Lingual Alignment in the Era of Multilingual LLM Embeddings**|Saughmon Boujkian et.al.|[2612.47643](http://arxiv.org/abs/2612.47643)|null|\n",
+    "2612.47407": "|**2026-12-29**|**Neither Prefixes nor Expansions: Learning and Mixing Sparse Representations of Text Embeddings**|Francesco Caporali et.al.|[2612.47407](http://arxiv.org/abs/2612.47407)|null|\n"
   },
   "Small Language Models": {
     "2509.06956": "|**2025-09-08**|**H$_{2}$OT: Hierarchical Hourglass Tokenizer for Efficient Video Pose Transformers**|Wenhao Li et.al.|[2509.06956](http://arxiv.org/abs/2509.06956)|null|\n",
@@ -13469,7 +13472,7 @@
     "2612.42556": "|**2026-12-26**|**Folding Pretrained Tabular Foundation Models**|Abdoul Majid Ousseini Thiombiano et.al.|[2612.42556](http://arxiv.org/abs/2612.42556)|null|\n",
     "2612.42494": "|**2026-12-26**|**Curvature-Aware Federated Edge Fine-Tuning: An Adaptive Sparse Framework with Fisher Information for Wireless Embodied Agents**|Lin Li et.al.|[2612.42494](http://arxiv.org/abs/2612.42494)|null|\n",
     "2612.42346": "|**2026-12-25**|**HuffEdge: A Resource-Efficient FPGA Accelerator for Memory-Bound LLM Inference via Entropy-Aware Quantization and Huffman Coding**|Ehsan Shaafi et.al.|[2612.42346](http://arxiv.org/abs/2612.42346)|null|\n",
-    "2612.42339": "|**2026-12-25**|**DriftSID-Bench: Measuring Semantic-ID Codebook Drift, Head-vs-Cold Trade-Offs, and Serving Physics in Generative Recommendation**|Rishabh Misra et.al.|[2612.42339](http://arxiv.org/abs/2612.42339)|null|\n",
+    "2612.42339": "|**2026-12-30**|**DriftSID-Bench: Measuring Semantic-ID Codebook Drift, Head-vs-Cold Trade-Offs, and Serving Physics in Generative Recommendation**|Rishabh Misra et.al.|[2612.42339](http://arxiv.org/abs/2612.42339)|null|\n",
     "2612.42336": "|**2026-12-25**|**Hyperparameter and Compression Optimization to Find Lightweight Multi-Task Models with a Classical Computer Vision Front End for Edge AI Defect Detection in Industrial Kit Assemblies**|Abdul Kareem Ansari et.al.|[2612.42336](http://arxiv.org/abs/2612.42336)|null|\n",
     "2612.42308": "|**2026-12-25**|**DetVIB: Task-Aware Pruning via Variational Information Bottleneck for Object Detection**|Nidhal Eddine Chenni et.al.|[2612.42308](http://arxiv.org/abs/2612.42308)|null|\n",
     "2612.42274": "|**2026-12-25**|**Acting on Choices That Do Not Stand: Small language models, lost decisions, and the price of a check**|Santhosh Kumar Ravindran et.al.|[2612.42274](http://arxiv.org/abs/2612.42274)|null|\n",
@@ -13510,7 +13513,27 @@
     "2612.45547": "|**2026-12-28**|**False Certainty in Generative Image Compression: Rate-Distortion-Risk and Certified Deployment**|Nikolay I. Kalmykov et.al.|[2612.45547](http://arxiv.org/abs/2612.45547)|null|\n",
     "2612.45446": "|**2026-12-28**|**Sol-Attn2: Unifying Attention Sparsification and Quantization for Efficient Video Generation**|Haopeng Li et.al.|[2612.45446](http://arxiv.org/abs/2612.45446)|null|\n",
     "2612.45999": "|**2026-12-28**|**Model-Specific Selection of Key and Value Codebooks for 2-Bit KV-Cache Quantization**|Meng Xie et.al.|[2612.45999](http://arxiv.org/abs/2612.45999)|null|\n",
-    "2612.45989": "|**2026-12-28**|**Tiny Chess Networks Without Explicit Search**|Akrit Woranithiphong et.al.|[2612.45989](http://arxiv.org/abs/2612.45989)|null|\n"
+    "2612.45989": "|**2026-12-28**|**Tiny Chess Networks Without Explicit Search**|Akrit Woranithiphong et.al.|[2612.45989](http://arxiv.org/abs/2612.45989)|null|\n",
+    "2612.49036": "|**2026-12-30**|**Locating is not repairing: A pre-registered test of targeted low-rank edits in small language models answering medical examination questions**|Anthonio Oladimeji Gabriel et.al.|[2612.49036](http://arxiv.org/abs/2612.49036)|null|\n",
+    "2612.48999": "|**2026-12-30**|**Reprise: Adapting Post-Trained Reasoning Language Models for Looping**|Miles Williams et.al.|[2612.48999](http://arxiv.org/abs/2612.48999)|null|\n",
+    "2612.48955": "|**2026-12-30**|**ResAR: Efficient Residual-Centric Inference for Spacetime Autoregressive Video Generation**|Minghe Li et.al.|[2612.48955](http://arxiv.org/abs/2612.48955)|null|\n",
+    "2612.48674": "|**2026-12-30**|**Full-Parameter Extraction of GPT-2-Style Transformers under Finite-Precision Discrete-Token Queries**|Yi Chen et.al.|[2612.48674](http://arxiv.org/abs/2612.48674)|null|\n",
+    "2612.48634": "|**2026-12-30**|**AdaWrite: Adaptive Write Depth Routing for Test-Time Training**|Yuan Zhuang et.al.|[2612.48634](http://arxiv.org/abs/2612.48634)|null|\n",
+    "2612.48579": "|**2026-12-30**|**MambaMolt: Low-Rank Recurrent State Truncation with Iterative SVD Update for Memory-Efficient Hybrid Mamba Inference**|Woojin Hyun et.al.|[2612.48579](http://arxiv.org/abs/2612.48579)|null|\n",
+    "2612.48432": "|**2026-12-30**|**PhysCache: Training-Free Physics-Aware KV Cache Compression for Spatiotemporal Forecasting**|Keonvin Park et.al.|[2612.48432](http://arxiv.org/abs/2612.48432)|null|\n",
+    "2612.48428": "|**2026-12-30**|**PrecisionProbe: Detecting Silent Substitution in Open-Weight LLM APIs**|Yixin Tan et.al.|[2612.48428](http://arxiv.org/abs/2612.48428)|null|\n",
+    "2612.48193": "|**2026-12-30**|**Prune in Token Space, Recover in Logit Space: Residual Visual Compression for Efficient Diffusion VLMs**|Xiang Xia et.al.|[2612.48193](http://arxiv.org/abs/2612.48193)|null|\n",
+    "2612.48132": "|**2026-12-30**|**ESD: Beyond Data and Model Scaling for Embodied Self-Driving**|Zixiang Ren et.al.|[2612.48132](http://arxiv.org/abs/2612.48132)|null|\n",
+    "2612.48121": "|**2026-12-30**|**Reasoning-Privileged Answer-First Tuning: Zero-Decode Language Models for Efficient Decision Tasks**|Longchao Da et.al.|[2612.48121](http://arxiv.org/abs/2612.48121)|null|\n",
+    "2612.48112": "|**2026-12-30**|**Circuit-Specific Template Library Pruning for Quantum Circuit Optimization**|Ruiyang Wang et.al.|[2612.48112](http://arxiv.org/abs/2612.48112)|null|\n",
+    "2612.48084": "|**2026-12-30**|**SAGE: Schema-Aware Generation of Differentially Private Synthetic Tabular Data with Small Language Models**|Antonio Pelusi et.al.|[2612.48084](http://arxiv.org/abs/2612.48084)|null|\n",
+    "2612.48082": "|**2026-12-30**|**DAGC: Efficient Decision-Aware Graph Condensation via Target-Masked Prototype Generation**|Junjie Li et.al.|[2612.48082](http://arxiv.org/abs/2612.48082)|null|\n",
+    "2612.47968": "|**2026-12-30**|**Tool Calling and Abstention in Bangla, English, and Banglish: Prompting and Parameter-Efficient Fine-Tuning**|Hussain Billah et.al.|[2612.47968](http://arxiv.org/abs/2612.47968)|null|\n",
+    "2612.47885": "|**2026-12-30**|**Learning Restless Matchings: Dynamic-Oracle Regret and Efficient Approximation**|Bhaskar Krishnamachari et.al.|[2612.47885](http://arxiv.org/abs/2612.47885)|null|\n",
+    "2612.47746": "|**2026-12-30**|**PATCH: Patch Attacks, Transfer, Controls, and Hardening**|Nathanael Ren et.al.|[2612.47746](http://arxiv.org/abs/2612.47746)|null|\n",
+    "2612.47585": "|**2026-12-30**|**Recovering Pruned MoEs by Adapting Expert Outputs**|Fufang Wen et.al.|[2612.47585](http://arxiv.org/abs/2612.47585)|null|\n",
+    "2612.47407": "|**2026-12-29**|**Neither Prefixes nor Expansions: Learning and Mixing Sparse Representations of Text Embeddings**|Francesco Caporali et.al.|[2612.47407](http://arxiv.org/abs/2612.47407)|null|\n",
+    "2612.47193": "|**2026-12-28**|**Nonperturbative M--Type IA String Duality: Microscopic Black Holes and Quantum Entanglement**|Shyamoli Chaudhuri et.al.|[2612.47193](http://arxiv.org/abs/2612.47193)|null|\n"
   },
   "Data Augmentation": {
     "2509.06750": "|**2025-09-08**|**Pothole Detection and Recognition based on Transfer Learning**|Mang Hu et.al.|[2509.06750](http://arxiv.org/abs/2509.06750)|null|\n",
@@ -15317,7 +15340,9 @@
     "2612.47103": "|**2026-12-29**|**Extraction of Adverse Drug Events Using Knowledge-enhanced Transformer-based Models**|Yu Geng et.al.|[2612.47103](http://arxiv.org/abs/2612.47103)|null|\n",
     "2612.47046": "|**2026-12-29**|**DyBenchEval: A Comprehensive Evaluation Suite for Measuring LLM-as-Dynamic-Benchmarker**|Pei Ke et.al.|[2612.47046](http://arxiv.org/abs/2612.47046)|null|\n",
     "2612.46438": "|**2026-12-29**|**Augmented Satellite Image Change Detection with Disentangled Invertible Networks**|Hichem Sahbi et.al.|[2612.46438](http://arxiv.org/abs/2612.46438)|null|\n",
-    "2612.45770": "|**2026-12-29**|**Beyond Region Mixing: RetinaMorph for Constraint-Preserving Lesion Augmentation in Retinal OCT**|Yue Zhang et.al.|[2612.45770](http://arxiv.org/abs/2612.45770)|null|\n"
+    "2612.45770": "|**2026-12-29**|**Beyond Region Mixing: RetinaMorph for Constraint-Preserving Lesion Augmentation in Retinal OCT**|Yue Zhang et.al.|[2612.45770](http://arxiv.org/abs/2612.45770)|null|\n",
+    "2612.47726": "|**2026-12-30**|**AutoCLS: Automated Transfer of Contrastive Learning Strategies Across Time Series Datasets**|Junyu Ke et.al.|[2612.47726](http://arxiv.org/abs/2612.47726)|null|\n",
+    "2612.47361": "|**2026-12-29**|**Photorealism Is Overrated: Cheap 2.5D Synthesis Matches Path-Traced Rendering for SKU Recognition from Thumbnails**|Balakumaran Nandagopal et.al.|[2612.47361](http://arxiv.org/abs/2612.47361)|null|\n"
   },
   "Synthetic Generation": {
     "2509.06798": "|**2025-09-08**|**SynthDrive: Scalable Real2Sim2Real Sensor Simulation Pipeline for High-Fidelity Asset Generation and Driving Data Synthesis**|Zhengqing Chen et.al.|[2509.06798](http://arxiv.org/abs/2509.06798)|null|\n",
@@ -18823,6 +18848,13 @@
     "2612.46295": "|**2026-12-29**|**HandVista: Scaling and Diversifying 3D Hand Pose Data through Rendering-Conditioned Image Generation**|Jinglei Zhang et.al.|[2612.46295](http://arxiv.org/abs/2612.46295)|null|\n",
     "2612.46294": "|**2026-12-29**|**LegatoServe: Goodput-Optimized Serving for Real-Time Streaming Text-to-Speech**|Fei Fang et.al.|[2612.46294](http://arxiv.org/abs/2612.46294)|null|\n",
     "2612.46062": "|**2026-12-29**|**Optimal Calibration and Power Limits for Large Language Model Watermark Detection**|Caixing Wang et.al.|[2612.46062](http://arxiv.org/abs/2612.46062)|null|\n",
-    "2612.45402": "|**2026-12-27**|**Financial Time-Series Generation: A Systematic Survey of Taxonomy, Evaluation, Datasets, and Open Challenges**|Yingxiao Zhang et.al.|[2612.45402](http://arxiv.org/abs/2612.45402)|null|\n"
+    "2612.45402": "|**2026-12-27**|**Financial Time-Series Generation: A Systematic Survey of Taxonomy, Evaluation, Datasets, and Open Challenges**|Yingxiao Zhang et.al.|[2612.45402](http://arxiv.org/abs/2612.45402)|null|\n",
+    "2612.48559": "|**2026-12-30**|**AnyMEF: Unified Multi-Exposure Fusion with a Flexible Generative Model**|Hanyue Lou et.al.|[2612.48559](http://arxiv.org/abs/2612.48559)|null|\n",
+    "2612.48538": "|**2026-12-30**|**FlashIn: Fast and Accurate Image Inversion for Real-time Image Editing**|Guangzhi Wang et.al.|[2612.48538](http://arxiv.org/abs/2612.48538)|null|\n",
+    "2612.47822": "|**2026-12-30**|**Resolving Finite-Temperature Quantum Transport via Physics-Constrained Generative Modeling**|Yinge Niu et.al.|[2612.47822](http://arxiv.org/abs/2612.47822)|null|\n",
+    "2612.47745": "|**2026-12-30**|**IRL4IDM: Inverse Reinforcement Learning for Inverse Dynamics Model in Video Generative Robot Planner**|Lei Huang et.al.|[2612.47745](http://arxiv.org/abs/2612.47745)|null|\n",
+    "2612.47619": "|**2026-12-30**|**Learning Constrained Transport Maps for Generative Models**|Irina Wang et.al.|[2612.47619](http://arxiv.org/abs/2612.47619)|null|\n",
+    "2612.47486": "|**2026-12-29**|**AmorphousMat: A Large-Scale Amorphous Materials Database with Crystal-to-Glass Generative Modeling**|Jaehyung Lee et.al.|[2612.47486](http://arxiv.org/abs/2612.47486)|null|\n",
+    "2612.47370": "|**2026-12-29**|**G-Inverse: Generative Neural Inverse Dynamics for Deformable Objects**|Qiuyi Ding et.al.|[2612.47370](http://arxiv.org/abs/2612.47370)|null|\n"
   }
 }
